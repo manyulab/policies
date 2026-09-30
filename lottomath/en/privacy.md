@@ -7,7 +7,7 @@ This privacy policy is applicable to the Lotto Math app (hereinafter referred to
 The Application collects and processes information when you download and use it. This information may include:
 
 * **Personal Information (Email Address)**: If you sign in via Google or utilize account synchronization features (e.g., data backup and restore), your email address may be collected and retained for account management and service provision.
-* **Financial Information (Purchase History)**: If you purchase a subscription within the Application, transaction information such as your purchase token, order ID, product ID, base plan ID, and purchase status is received from Google Play to verify and manage your subscription rights. The Service Provider does not directly collect or store payment card details or other raw financial information, which are handled directly by Google Play and payment processors.
+* **Financial Information (Purchase History)**: If you purchase an in-app item within the Application, transaction details such as purchase token, order ID, product ID, and purchase status are received and processed from Google Play to verify and manage your premium entitlements. The Service Provider does not directly collect or store payment card details or other raw financial information, which are handled directly by Google Play and payment processors.
 * **Device or Other Identifiers**: Your mobile device's Advertising ID (`AD_ID`), Firebase Instance ID, FCM push notification tokens, and anonymous user identifiers for service management are collected.
 * **App Activity & Interaction Data**: Usage statistics, such as pages visited in the Application, feature interaction logs, access dates, and time spent, are collected.
 * **App Info and Performance (Crash Logs & Diagnostics)**: Crash reports and system diagnostic logs are collected to analyze errors and improve app stability.
@@ -23,7 +23,7 @@ The Service Provider values the confidentiality of your information. All data tr
 
 ## Do third parties see and/or have access to information obtained by the Application?
 
-Data may be transmitted to third-party service providers to assist the Service Provider in improving the Application, delivering advertisements, analyzing app stability, sending push notifications, and verifying subscription/in-app purchase status.
+Data may be transmitted to third-party service providers to assist the Service Provider in improving the Application, delivering advertisements, analyzing app stability, sending push notifications, and verifying in-app purchase status.
 
 The Application utilizes third-party services that have their own Privacy Policies regarding data processing. Below are the links to the Privacy Policies of third-party service providers used by the Application:
 
@@ -38,7 +38,7 @@ The Application utilizes third-party services that have their own Privacy Polici
 * [Firebase Cloud Messaging (FCM)](https://firebase.google.com/support/privacy/)
   - Collects and uses FCM registration tokens (device identifiers) for developer communications and push notification delivery.
 * [RevenueCat](https://www.revenuecat.com/privacy/)
-  - Processes purchase history and anonymous user identifiers to verify subscription access and handle billing support.
+  - Processes purchase history and anonymous device identifiers to verify in-app purchase entitlements and handle billing support.
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
@@ -64,7 +64,7 @@ The Application does not address anyone under the age of 13. The Service Provide
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-08-09.
+This privacy policy is effective as of 2026-10-01.
 
 ## Your Consent
 
