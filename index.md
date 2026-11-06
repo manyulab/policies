@@ -230,6 +230,15 @@ Welcome to the official app policy page of Manyu Lab. Below is the list of Priva
   * [개인정보처리방침](./partfree/ko/privacy.md)
   * [이용약관](./partfree/ko/terms.md)
 
+## PureClip
+
+* **English (영어)**
+  * [Privacy Policy](./pureclip/en/privacy.md)
+  * [Terms & Conditions](./pureclip/en/terms.md)
+* **Korean (한국어 - 기준 언어)**
+  * [개인정보처리방침](./pureclip/ko/privacy.md)
+  * [이용약관](./pureclip/ko/terms.md)
+
 ## Shopping List
 
 * **English (영어)**
@@ -285,4 +294,4 @@ Welcome to the official app policy page of Manyu Lab. Below is the list of Priva
   * [이용약관](./visionloop/ko/terms.md)
 
 ---
-*Last updated: 2026-08-13*
+*Last updated: 2026-11-06*
