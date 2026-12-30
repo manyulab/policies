@@ -140,6 +140,15 @@ Welcome to the official app policy page of Manyu Lab. Below is the list of Priva
   * [개인정보처리방침](./lottomath/ko/privacy.md)
   * [이용약관](./lottomath/ko/terms.md)
 
+## Markdown Viewer
+
+* **English (영어)**
+  * [Privacy Policy](./markdownviewer/en/privacy.md)
+  * [Terms & Conditions](./markdownviewer/en/terms.md)
+* **Korean (한국어 - 기준 언어)**
+  * [개인정보처리방침](./markdownviewer/ko/privacy.md)
+  * [이용약관](./markdownviewer/ko/terms.md)
+
 ## Match Color
 
 * **English (영어)**
@@ -194,15 +203,6 @@ Welcome to the official app policy page of Manyu Lab. Below is the list of Priva
   * [개인정보처리방침](./memorize/ko/privacy.md)
   * [이용약관](./memorize/ko/terms.md)
 
-## NutriMatch
-
-* **English (영어)**
-  * [Privacy Policy](./nutrimatch/en/privacy.md)
-  * [Terms & Conditions](./nutrimatch/en/terms.md)
-* **Korean (한국어 - 기준 언어)**
-  * [개인정보처리방침](./nutrimatch/ko/privacy.md)
-  * [이용약관](./nutrimatch/ko/terms.md)
-
 ## Nutrient Rankings
 
 * **English (영어)**
@@ -211,6 +211,15 @@ Welcome to the official app policy page of Manyu Lab. Below is the list of Priva
 * **Korean (한국어 - 기준 언어)**
   * [개인정보처리방침](./nutrirank/ko/privacy.md)
   * [이용약관](./nutrirank/ko/terms.md)
+
+## NutriMatch
+
+* **English (영어)**
+  * [Privacy Policy](./nutrimatch/en/privacy.md)
+  * [Terms & Conditions](./nutrimatch/en/terms.md)
+* **Korean (한국어 - 기준 언어)**
+  * [개인정보처리방침](./nutrimatch/ko/privacy.md)
+  * [이용약관](./nutrimatch/ko/terms.md)
 
 ## Omega-3
 
@@ -294,4 +303,4 @@ Welcome to the official app policy page of Manyu Lab. Below is the list of Priva
   * [이용약관](./visionloop/ko/terms.md)
 
 ---
-*Last updated: 2026-11-06*
+*Last updated: 2026-12-30*
